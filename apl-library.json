@@ -1,0 +1,20 @@
+{
+  "name": "crap4py",
+  "package": "crap4py",
+  "version": "1.0.0",
+  "title": "مكتبة crap4py للغة APL",
+  "description": "مكتبة crap4py للغة APL. كلمات عربية للغة APL تلف حزمة crap4py.",
+  "entry": "crap4py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "crap4py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "crap4py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-crap4py"
+}
