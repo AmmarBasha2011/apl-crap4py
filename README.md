@@ -1,3 +1,5 @@
+Last updated: 2026-12-17
+
 # مكتبة crap4py للغة APL
 
 مكتبة crap4py للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `crap4py`.
